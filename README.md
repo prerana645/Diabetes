@@ -1,8 +1,8 @@
-# diabetes_prediction
+# diabetes-prediction
 Preview of the Project
 
 
-# DIABETES_PREDICTION
+# DIABETES-PREDICTION
 Predicting the diabets
 
 #  Diabetes Prediction System
@@ -24,7 +24,6 @@ A Machine Learning-based web application that predicts the likelihood of diabete
 -  Dark Mode Support
 -  Progressive Web App (PWA) Support
 
----
 
 ##  Technologies Used
 
