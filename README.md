@@ -42,6 +42,7 @@ A Machine Learning-based web application that predicts the likelihood of diabete
 
 Diabetes-Prediction-System/
 │
+|
 ├── app.py
 ├── diabetes.csv
 ├── requirements.txt
@@ -53,6 +54,7 @@ Diabetes-Prediction-System/
 │   ├── prediction.png
 │   └── hospitals.png
 └── README.md
+
 
 
 ## Dataset
